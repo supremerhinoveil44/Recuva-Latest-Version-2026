@@ -1,7 +1,7 @@
 # Recuva
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Recuva-Latest-Version-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Recuva-Latest-Version-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Recuva is an external gaming assistant utility providing customizable tactical overlays, map awareness, and real-time status indicators.
